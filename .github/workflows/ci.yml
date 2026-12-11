@@ -110,7 +110,7 @@ jobs:
       - name: Tests E2E et accessibilité (pytest + Playwright)
         env:
           BASE_URL: http://127.0.0.1:5173
-        run: pytest tests_e2e/ -v
+        run: pytest frontend/tests/tE2E/ -v
         # Adaptez "tests_e2e/" selon l'emplacement réel de vos fichiers test_*.py
 
       - name: Logs des serveurs (en cas d'échec)
